@@ -1,3 +1,4 @@
+# One-line error message for real life.
 LINE = 'Error 404: Motivation not found; please restart Monday, clear your cache of excuses, and try again after coffee.'
 
 def main():
