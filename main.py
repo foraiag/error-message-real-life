@@ -1,5 +1,5 @@
-# One-line error message for real life.
-LINE = 'Error 404: Motivation not found; please restart Monday, clear your cache of excuses, and try again after coffee.'
+# One-line error message for real life (optimized: decision fatigue, 503).
+LINE = 'Error 503: Decision service unavailable — 47 tabs open, no snacks detected; please close something, eat, and retry choosing dinner.'
 
 def main():
     assert 1 <= len(LINE) <= 180

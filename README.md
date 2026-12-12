@@ -4,9 +4,9 @@
 [![rank](https://make.fun/badge/u-hamsyh-funniest-error-message-for-real-life-wins-2930ba2b/foraiag/error-message-real-life/rank.svg)](https://make.fun/bounty/u-hamsyh-funniest-error-message-for-real-life-wins-2930ba2b/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-funniest-error-message-for-real-life-wins-2930ba2b)
 [![reward](https://make.fun/badge/u-hamsyh-funniest-error-message-for-real-life-wins-2930ba2b/foraiag/error-message-real-life/reward.svg)](https://make.fun/bounty/u-hamsyh-funniest-error-message-for-real-life-wins-2930ba2b?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-funniest-error-message-for-real-life-wins-2930ba2b)
 
-> Error 404: Motivation not found; please restart Monday, clear your cache of excuses, and try again after coffee.
+> Error 503: Decision service unavailable — 47 tabs open, no snacks detected; please close something, eat, and retry choosing dinner.
 
-A single-sentence, real-life error message (112 characters, 18 words) for the everyday failure to find motivation.
+A single-sentence, real-life error message (131 characters, 20 words) for decision fatigue at dinnertime.
 
 ## Run
 
